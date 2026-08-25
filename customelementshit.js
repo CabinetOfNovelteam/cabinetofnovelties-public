@@ -11,10 +11,10 @@ class entirefuckingsite extends HTMLElement {
       shadow.appendChild(templaye.content.cloneNode(true))
 
 
-      if (window.screen.width > 600) {
-        var huhh = shadow.getElementById("scaleme")
-        huhh.style.fontSize = [((window.screen.width / 1536)*100),"%"].join('')
-      }
+      // if (window.screen.width > 600) {
+      //   var huhh = shadow.getElementById("scaleme")
+      //   huhh.style.fontSize = [((window.screen.width / 1536)*100),"%"].join('')
+      // }
       
 
 
