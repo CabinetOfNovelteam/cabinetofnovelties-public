@@ -86,12 +86,14 @@ button:active {
   overflow: hidden;
   font-size: 1em;
   font-weight: bolder;
+  display: flex;
+  align-items: center;
+
 }
 
 .barthing p {
   animation: textscroll 20s linear infinite;
   position: absolute;
-  top: -50%;
   text-align: center;
   white-space: nowrap;
   overflow: hidden;
@@ -111,14 +113,14 @@ button:active {
 }
 
 .bluh {
-  max-width: 18em;
+  width: 18em;
   margin: 0.5em;
   grid-area: main;
 }
 
 .bluh2 {
   margin: 0.5em;
-  max-width: 12.5em;
+  width: 12.5em;
   grid-area: side;
 }
 
@@ -127,7 +129,7 @@ button:active {
   margin-top: 1em;
   border: 0.3em #4B2828 solid;
   border-radius: 0.3em;
-  width: 100%;
+  width: auto;
   text-align: center;
   grid-area: navbar;
 
@@ -141,14 +143,12 @@ button:active {
   }
 
   .bluh {
-    max-width: none;
+    width: auto;
   }
 
   .bluh2 {
-    max-width: none;
+    width: auto;
   }
-
-  .nav {}
 }
 
 @keyframes rainbow {
